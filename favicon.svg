@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" role="img" aria-label="Biological Frontier Foundation">
+  <rect width="40" height="40" rx="8" fill="#0D2818"/>
+  <path d="M20 4L8 11v18l12 7 12-7V11L20 4z" stroke="#F0FFF4" stroke-width="1.6" fill="none"/>
+  <path d="M14 14c0 0 2 4 6 4s6-4 6-4" stroke="#74C69D" stroke-width="1.6" fill="none"/>
+  <path d="M14 22c0 0 2 4 6 4s6-4 6-4" stroke="#74C69D" stroke-width="1.6" fill="none"/>
+  <path d="M14 18c0 0 2-4 6-4s6 4 6 4" stroke="#F5D060" stroke-width="1.6" fill="none"/>
+  <path d="M14 26c0 0 2-4 6-4s6 4 6 4" stroke="#F5D060" stroke-width="1.6" fill="none"/>
+  <circle cx="14" cy="14" r="1.6" fill="#63B3ED"/>
+  <circle cx="26" cy="14" r="1.6" fill="#63B3ED"/>
+  <circle cx="14" cy="22" r="1.6" fill="#63B3ED"/>
+  <circle cx="26" cy="22" r="1.6" fill="#63B3ED"/>
+</svg>
